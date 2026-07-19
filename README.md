@@ -45,6 +45,13 @@ separate in-flight EF 10 ports of Pomelo were checked and two carry the defect, 
 [#2019](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/pull/2019),
 which was built from source and confirmed to fail.
 
+## Reported at
+
+- [microting/Pomelo.EntityFrameworkCore.MySql#412](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/issues/412)
+  — issue against the fork that ships the affected package.
+- [PomeloFoundation/Pomelo.EntityFrameworkCore.MySql#2019](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/pull/2019#issuecomment-5015407242)
+  — comment on the EF Core 10 upgrade PR, which carries the same defect.
+
 ## Which branches are affected
 
 The provider decides whether it can emit a multi-table `DELETE` in
